@@ -1,60 +1,57 @@
 <div align="center">
 
-# Samadhan Erande
+# Hi, I'm Samadhan Erande 👋
 
-### Full Stack Developer • DevOps Engineer • Blockchain Developer
+### Software Engineer | Backend Developer | DevOps Engineer | Blockchain Developer
 
-B.Tech IT @ IIIT Vadodara (2023 – 2027)
+Building scalable backend systems, cloud-native applications, and decentralized solutions.
 
-[Portfolio](https://samadhanerande-portfolio.vercel.app/) • [LinkedIn](https://www.linkedin.com/in/samadhan-erande-103712326/) • [GitHub](https://github.com/erandesamadhan2003)
+[Portfolio](https://samadhanerande-portfolio.vercel.app/) •
+[LinkedIn](https://www.linkedin.com/in/samadhan-erande-103712326/) •
+[GitHub](https://github.com/erandesamadhan2003)
 
 </div>
 
 ---
 
-## About Me
+# About Me
 
-Software Engineer focused on:
+I'm a software engineer with a strong interest in **Backend Development, Cloud Computing, DevOps, and Blockchain**.
 
-- Full Stack Development
-- DevOps & Cloud Engineering
-- Blockchain Development
-- Real-Time Systems
-
-Building scalable applications, cloud-native systems, and decentralized solutions. :contentReference[oaicite:0]{index=0}
+I enjoy designing scalable systems, building secure APIs, deploying cloud-native applications, and exploring distributed technologies. I continuously learn modern software engineering practices and enjoy solving complex technical challenges.
 
 ---
 
-## Tech Stack
+# Tech Stack
 
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=c,cpp,js,python,solidity,bash" />
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,js,ts,python,solidity,bash" />
 </p>
 
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,angular,redux,html,css" />
+<img src="https://skillicons.dev/icons?i=react,angular,redux,html,css,tailwind" />
 </p>
 
 ### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet" />
 </p>
 
 ### DevOps & Cloud
 
 <p>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,terraform,linux,githubactions" />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,terraform,linux,githubactions,nginx" />
 </p>
 
 ### Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,sqlite" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,redis" />
 </p>
 
 ### Blockchain
@@ -63,62 +60,90 @@ Building scalable applications, cloud-native systems, and decentralized solution
 <img src="https://skillicons.dev/icons?i=ethereum" />
 </p>
 
-**Tools:** Hardhat • Ethers.js • OpenZeppelin • Git • Postman • WebSockets
+**Tools**
+
+Git • GitHub • Postman • Prisma • Hardhat • Ethers.js • OpenZeppelin • WebSockets
 
 ---
 
-## Experience
+# Experience
 
-### Full Stack Developer Intern *(ERP Development)*  
+## Full Stack Developer Intern
 **Feb 2026 – May 2026**
 
-- Built ERP modules supporting **500K+ users**
-- Worked with Angular, Signals, Angular Material
-- Implemented role-based workflows and enterprise modules
-- Integrated frontend with C# backend APIs
+- Developed enterprise ERP modules using Angular and ASP.NET Core
+- Built reusable UI components with Angular Material
+- Integrated frontend with REST APIs
+- Worked on authentication, role-based access control, and business workflows
+- Collaborated with the development team using Git
 
-### React Native Developer Intern  
+---
+
+## React Native Developer Intern
 **Aug 2025 – Jan 2026**
 
-- Developed cross-platform applications
-- Integrated REST APIs and Redux
-- Achieved 95% code reuse across Android & iOS
+- Built cross-platform mobile applications
+- Integrated REST APIs
+- Implemented state management using Redux
+- Improved application performance and user experience
 
 ---
 
-## Featured Projects
+# Featured Projects
 
 ### SecureVote
-Blockchain E-Voting platform using Solidity & Ethereum.
+
+A decentralized e-voting platform built using Solidity and Ethereum, featuring smart contracts, secure authentication, and transparent voting.
 
 ### CoCode
-Real-time collaborative code editor with AI integration.
 
-### Custom Unix Shell
-Unix shell implementation with process management and piping.
+A real-time collaborative code editor supporting live editing, synchronization, and AI-powered development assistance.
+
+### ERP Management System
+
+A full-stack ERP platform built with Angular, ASP.NET Core, SQL Server, and Docker.
+
+### WalletPulse
+
+A desktop expense management application built with Electron, React, Node.js, and MongoDB.
+
+---
+
+# Areas of Interest
+
+- Backend Development
+- System Design
+- Cloud Computing
+- Kubernetes
+- DevOps
+- Blockchain
+- Distributed Systems
+- API Development
 
 ---
 
-## Achievements
-
-🏆 HackIIITV 2025 Winner (1st Place)
-
-💻 Solved 400+ DSA Problems
-
-⚙ Full Stack • DevOps • Blockchain
-
----
+# GitHub Stats
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=erandesamadhan2003&theme=tokyonight&show_icons=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=erandesamadhan2003&show_icons=true&theme=tokyonight"/>
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=erandesamadhan2003&layout=compact&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=erandesamadhan2003&layout=compact&theme=tokyonight"/>
 
 </div>
 
 <div align="center">
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=erandesamadhan2003&theme=tokyonight"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### Thanks for visiting!
+
+Always interested in collaborating on Backend, Cloud, DevOps, and Blockchain projects.
 
 </div>
