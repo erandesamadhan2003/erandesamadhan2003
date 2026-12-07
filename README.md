@@ -126,7 +126,7 @@ I have hands-on experience building scalable web applications, backend services,
 
 <div align="center">
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=erandesamadhan2003&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&count_private=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=erandesamadhan2003&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9" />
 <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=erandesamadhan2003&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9" />
 
 <br/><br/>
@@ -135,7 +135,22 @@ I have hands-on experience building scalable web applications, backend services,
 
 <br/><br/>
 
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=erandesamadhan2003&theme=github_dark" />
+<!-- 3D Contribution Graph -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg" />
+  <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-green.svg" width="98%" />
+</picture>
+
+<br/><br/>
+
+### 🎮 Pacman Contribution Graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/erandesamadhan2003/erandesamadhan2003/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/erandesamadhan2003/erandesamadhan2003/output/pacman-contribution-graph.svg" />
+  <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/erandesamadhan2003/erandesamadhan2003/output/pacman-contribution-graph.svg" width="98%" />
+</picture>
 
 </div>
 
